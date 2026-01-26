@@ -2,6 +2,7 @@ import { Delivery } from "./common";
 
 // TODO: Create a type for course ids, which should be strings
 type CourseId = string;
+type ProgramId = string;
 // TODO: Create an interface for courses
 // The interface should include the following properties:
 // an id (hint: use the CourseId type created above)
@@ -27,5 +28,5 @@ export interface Course {
   delivery?: Delivery;
   preReq?: CourseId[];
   note?: string;
-  programsPartOf?: programId[];
+  programsPartOf?: ProgramId[];
 }
